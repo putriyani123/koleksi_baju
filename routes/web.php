@@ -20,3 +20,7 @@ Route::get('/', function () {
     return view('welcome');
 });
 
+
+Route::get('celana', function () {
+    return view('celana.index');
+});
